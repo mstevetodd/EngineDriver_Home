@@ -27,7 +27,7 @@ Changes included in Engine Driver Production version **2.44.237**:
 Beta Changes
 --------------------------------------------
 
-Changes included in Engine Driver Beta version **2.44.239**:
+Changes included in Engine Driver Beta version **2.45.239**:
 
    * Additional commands for the 'Keyboard' gamepad type
    * More reliable and faster handling of DCC-EX messages
