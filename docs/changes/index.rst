@@ -29,10 +29,11 @@ Beta Changes
 
 Changes included in Engine Driver Beta version **2.44.239**:
 
-* Additional commands for the 'Keyboard' gamepad type
-* More reliable and faster handling of DCC-EX messages
-* Added option to hide the slider on the second and subsequent throttles (for controlling functions on trailing locos in a consist/MU)
-
+   * Additional commands for the 'Keyboard' gamepad type
+   * More reliable and faster handling of DCC-EX messages
+   * Added option to hide the slider on the second and subsequent throttles (for controlling functions on trailing locos in a consist/MU)
+   * More reliable connections: reconnects after the server stops, keeps working after a message it can't process, and connects to a command station access point first time
+   * Fixes for the fast clock, route states and the background notification
  
 Complete ChangeLog
 --------------------------------------------
