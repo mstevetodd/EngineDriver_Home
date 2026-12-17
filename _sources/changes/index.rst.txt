@@ -27,7 +27,11 @@ Changes included in Engine Driver Production version **2.44.237**:
 Beta Changes
 --------------------------------------------
 
-Changes included in Engine Driver Beta version **none yet**:
+Changes included in Engine Driver Beta version **2.44.239**:
+
+* Additional commands for the 'Keyboard' gamepad type
+* More reliable and faster handling of DCC-EX messages
+* Added option to hide the slider on the second and subsequent throttles (for controlling functions on trailing locos in a consist/MU)
 
  
 Complete ChangeLog
